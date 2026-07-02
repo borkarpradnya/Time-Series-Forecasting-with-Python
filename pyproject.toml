@@ -239,7 +239,7 @@ mlflow_tests = [
 notebooks = [
   # needed for the blog post notebooks
   "matplotlib",
-  "numpy<2",
+  "numpy<3",
   "scipy<1.16",
   "pmdarima",
   "seaborn",
@@ -254,7 +254,7 @@ notebooks = [
   "statsforecast",
 ]
 numpy1 = [
-  "numpy<2.0.0",
+  "numpy<3.0.0",
 ]
 pandas1 = [
   "pandas<2.0.0",
